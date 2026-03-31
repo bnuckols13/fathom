@@ -1,0 +1,46 @@
+{
+  "id": "b7c4a304",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-26T03:37:17.188Z",
+  "mode": "facilitated",
+  "capture1": {
+    "narrative": "There was a moment in a meeting where everyone went quiet after the director's comment. Nobody challenged it.",
+    "signification": {
+      "experienceType": [
+        0.16852927768018094,
+        0.21156384542979872,
+        0.6199068768900202
+      ],
+      "stakes": [
+        0.5954510060569363,
+        0.12788966231879462,
+        0.27665933162426914
+      ],
+      "temporalCharacter": [
+        0.06691828060488055,
+        0.7501722096385756,
+        0.1829095097565438
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The 'open door policy' is a joke. The last person who used it was managed out.",
+    "signification": {
+      "energySlider": 0.7095497284287107,
+      "saidUnsaidSlider": 0.9000903553896826,
+      "affectTriad": [
+        0.39040285558131477,
+        0.17527107558108138,
+        0.4343260688376039
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Adults Have Left",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "fear",
+      "pattern": "recurring"
+    }
+  }
+}

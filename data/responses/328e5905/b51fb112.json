@@ -1,0 +1,46 @@
+{
+  "id": "b51fb112",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-25T04:18:18.229Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "A cross-functional project actually worked — people were surprised it was even possible here.",
+    "signification": {
+      "experienceType": [
+        0.7378921047347452,
+        0.20565407911621378,
+        0.05645381614904098
+      ],
+      "stakes": [
+        0.19286759340122855,
+        0.51010619357811,
+        0.29702621302066134
+      ],
+      "temporalCharacter": [
+        0.5955455534073993,
+        0.2556084550191627,
+        0.14884599157343806
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The restructuring is really about one executive's ego, not business needs.",
+    "signification": {
+      "energySlider": 0.4315506773185376,
+      "saidUnsaidSlider": 0.5063334629981558,
+      "affectTriad": [
+        0.3469796195653531,
+        0.2889717049173165,
+        0.36404867551733044
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Another Reorganization",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "fear",
+      "pattern": "recurring"
+    }
+  }
+}

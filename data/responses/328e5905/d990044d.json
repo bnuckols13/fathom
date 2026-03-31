@@ -1,0 +1,46 @@
+{
+  "id": "d990044d",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-27T10:02:39.098Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "Someone leaked the restructuring plan and suddenly everyone was positioning instead of working.",
+    "signification": {
+      "experienceType": [
+        0.6966509093025708,
+        0.2525022373684621,
+        0.05084685332896711
+      ],
+      "stakes": [
+        0.22201716507259553,
+        0.46385219259616395,
+        0.31413064233124055
+      ],
+      "temporalCharacter": [
+        0.6942343435180619,
+        0.15587300143784039,
+        0.14989265504409763
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "Everyone knows the strategy won't work but nobody will say it to the board.",
+    "signification": {
+      "energySlider": 0.4998943109781079,
+      "saidUnsaidSlider": 0.9025368234203701,
+      "affectTriad": [
+        0.3709378729008707,
+        0.22600864556166964,
+        0.40305348153745973
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Thing We Don't Discuss",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "fear",
+      "pattern": "recurring"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "0bc7c048",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-31T11:02:13.898Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The CEO's town hall felt like a performance. The Q&A questions were pre-screened.",
+    "signification": {
+      "experienceType": [
+        0.7089916295870964,
+        0.17677102984165835,
+        0.1142373405712453
+      ],
+      "stakes": [
+        0.21960933052206444,
+        0.43270484685171967,
+        0.34768582262621583
+      ],
+      "temporalCharacter": [
+        0.6376743342702034,
+        0.22961781080428134,
+        0.13270785492551526
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The restructuring is really about one executive's ego, not business needs.",
+    "signification": {
+      "energySlider": 0.4521871949223307,
+      "saidUnsaidSlider": 0.4756735254292417,
+      "affectTriad": [
+        0.4456636761004573,
+        0.21492535317711386,
+        0.3394109707224287
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Quiet Exodus",
+    "signification": {
+      "speakability": "open",
+      "agency": "unacknowledged_desire",
+      "pattern": "nightmare"
+    }
+  }
+}

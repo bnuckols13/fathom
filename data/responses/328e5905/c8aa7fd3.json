@@ -1,0 +1,46 @@
+{
+  "id": "c8aa7fd3",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-26T18:56:09.452Z",
+  "mode": "facilitated",
+  "capture1": {
+    "narrative": "We lost three key people in a month. Leadership said it was normal attrition.",
+    "signification": {
+      "experienceType": [
+        0.1533865739154581,
+        0.19074833870059069,
+        0.6558650873839511
+      ],
+      "stakes": [
+        0.6334637146696909,
+        0.14377708945733209,
+        0.222759195872977
+      ],
+      "temporalCharacter": [
+        0.07632324788629187,
+        0.7150644539417282,
+        0.20861229817197982
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The restructuring is really about one executive's ego, not business needs.",
+    "signification": {
+      "energySlider": 0.7020066537867107,
+      "saidUnsaidSlider": 0.38692725112990844,
+      "affectTriad": [
+        0.503611511312046,
+        0.1689398051637189,
+        0.327448683524235
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Emperor's New Strategy",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "unacknowledged_desire",
+      "pattern": "recurring"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* ── Depth Palette ── */
+  --abyssal:      #07090f;
+  --pelagic:      #0d1117;
+  --hadal:        #131c2e;
+  --current:      #1e2d45;
+  --upwelling:    #2a3f5f;
+  --thermocline:  #4a6b8a;
+  --drift:        #7ba7bc;
+
+  /* ── Signal Colors ── */
+  --bioluminescent: #3dd6a3;
+  --phosphor:       #e8c97a;
+  --sonar:          #6fb3e0;
+  --rose-depth:     #c47a85;
+
+  /* ── Surface ── */
+  --foam:    #eee8df;
+  --tide:    #c5bdb4;
+  --shore:   #8a9ba8;
+
+  /* ── Typography ── */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body:    'Cormorant', Georgia, serif;
+  --font-ui:      'Libre Franklin', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+
+  --ease-depth: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--pelagic);
+  color: var(--tide);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes sonarRing {
+  0%   { transform: translate(-50%, -50%) scale(0.3); opacity: 0.8; }
+  100% { transform: translate(-50%, -50%) scale(3);   opacity: 0; }
+}
+@keyframes depthFloat {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-5px); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--current); border-radius: 3px; }
+
+input[type="range"] {
+  -webkit-appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--current);
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--bioluminescent);
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(61, 214, 163, 0.4);
+}

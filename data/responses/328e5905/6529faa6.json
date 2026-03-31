@@ -1,0 +1,46 @@
+{
+  "id": "6529faa6",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-31T04:25:16.693Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The new reorganization was announced in an email at 6pm on a Friday. Nobody was consulted.",
+    "signification": {
+      "experienceType": [
+        0.7320085120868002,
+        0.14114243092295486,
+        0.12684905699024496
+      ],
+      "stakes": [
+        0.2230060085391747,
+        0.4900786043810907,
+        0.2869153870797345
+      ],
+      "temporalCharacter": [
+        0.576590501971496,
+        0.2186448425584466,
+        0.20476465547005734
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The 'open door policy' is a joke. The last person who used it was managed out.",
+    "signification": {
+      "energySlider": 0.8730615910960662,
+      "saidUnsaidSlider": 0.8562950354215151,
+      "affectTriad": [
+        0.4206258380314545,
+        0.22472464368723918,
+        0.3546495182813065
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Groundhog Day",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "unacknowledged_desire",
+      "pattern": "fairy_tale"
+    }
+  }
+}

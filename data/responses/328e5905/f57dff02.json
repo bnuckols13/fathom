@@ -1,0 +1,46 @@
+{
+  "id": "f57dff02",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-28T22:16:50.737Z",
+  "mode": "facilitated",
+  "capture1": {
+    "narrative": "My manager pulled me aside and said they didn't agree with the new policy but couldn't say that publicly.",
+    "signification": {
+      "experienceType": [
+        0.2354515496123906,
+        0.6076723423336046,
+        0.1568761080540049
+      ],
+      "stakes": [
+        0.28799823390957796,
+        0.253909034213309,
+        0.45809273187711314
+      ],
+      "temporalCharacter": [
+        0.09203363690261031,
+        0.6207782258151839,
+        0.2871881372822057
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "I've been looking for other jobs for three months.",
+    "signification": {
+      "energySlider": 0.8299409485617253,
+      "saidUnsaidSlider": 0.5981553902141925,
+      "affectTriad": [
+        0.36409740787633543,
+        0.2623117309898216,
+        0.37359086113384293
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Groundhog Day",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "knowledge",
+      "pattern": "fairy_tale"
+    }
+  }
+}

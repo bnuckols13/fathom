@@ -1,0 +1,46 @@
+{
+  "id": "a02babaf",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-31T07:33:03.446Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "Someone leaked the restructuring plan and suddenly everyone was positioning instead of working.",
+    "signification": {
+      "experienceType": [
+        0.7680239099733611,
+        0.13200623043709614,
+        0.09996985958954273
+      ],
+      "stakes": [
+        0.1892428900786646,
+        0.4773608217321405,
+        0.33339628818919487
+      ],
+      "temporalCharacter": [
+        0.6315995230854233,
+        0.15410467873106976,
+        0.2142957981835069
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "I've been looking for other jobs for three months.",
+    "signification": {
+      "energySlider": 0.7161972737822337,
+      "saidUnsaidSlider": 0.45099593825654893,
+      "affectTriad": [
+        0.4490508789473482,
+        0.20469042692390726,
+        0.3462586941287445
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Trust Fall (Nobody Catching)",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "unacknowledged_desire",
+      "pattern": "recurring"
+    }
+  }
+}

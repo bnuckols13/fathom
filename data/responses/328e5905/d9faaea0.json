@@ -1,0 +1,46 @@
+{
+  "id": "d9faaea0",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-31T20:40:23.555Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The quarterly review felt like theater. Everyone performed confidence while knowing the numbers were propped up.",
+    "signification": {
+      "experienceType": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "stakes": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "temporalCharacter": [
+        0.1,
+        0.7,
+        0.2
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "Nobody believes the strategy will work but the board has already been told it will.",
+    "signification": {
+      "energySlider": 0.78,
+      "saidUnsaidSlider": 0.85,
+      "affectTriad": [
+        0.5,
+        0.2,
+        0.3
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Performance Review That Reviews Nothing",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "fear",
+      "pattern": "recurring"
+    }
+  }
+}

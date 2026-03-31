@@ -1,0 +1,46 @@
+{
+  "id": "43df18ea",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-27T09:35:51.993Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The quarterly results were celebrated, but everyone knew the numbers were achieved by burning people out.",
+    "signification": {
+      "experienceType": [
+        0.25886276646897577,
+        0.624693513852859,
+        0.11644371967816529
+      ],
+      "stakes": [
+        0.32572481664761366,
+        0.23300187236309364,
+        0.44127331098929273
+      ],
+      "temporalCharacter": [
+        0.15816836317129837,
+        0.5713107326664602,
+        0.27052090416224156
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "Everyone knows the strategy won't work but nobody will say it to the board.",
+    "signification": {
+      "energySlider": 0.6992596094189925,
+      "saidUnsaidSlider": 0.7098649078411963,
+      "affectTriad": [
+        0.36196291293976607,
+        0.22994509493708262,
+        0.40809199212315134
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Business As Unusual",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "knowledge",
+      "pattern": "fairy_tale"
+    }
+  }
+}

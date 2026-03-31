@@ -1,0 +1,46 @@
+{
+  "id": "e1c3a7b5",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-28T16:56:50.684Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "We lost three key people in a month. Leadership said it was normal attrition.",
+    "signification": {
+      "experienceType": [
+        0.6600239583815389,
+        0.25668983357932085,
+        0.08328620803914018
+      ],
+      "stakes": [
+        0.15124377386407503,
+        0.582632104407856,
+        0.2661241217280691
+      ],
+      "temporalCharacter": [
+        0.5865760412084955,
+        0.19306097665362287,
+        0.22036298213788155
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "I've been looking for other jobs for three months.",
+    "signification": {
+      "energySlider": 0.7918457820934762,
+      "saidUnsaidSlider": 0.6537860962672819,
+      "affectTriad": [
+        0.2974817620955423,
+        0.3273590642321375,
+        0.37515917367232005
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Still Waiting",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "unacknowledged_desire",
+      "pattern": "recurring"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "9e4486b1",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-27T10:15:40.444Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "Someone leaked the restructuring plan and suddenly everyone was positioning instead of working.",
+    "signification": {
+      "experienceType": [
+        0.14058586699192324,
+        0.12306982537158395,
+        0.7363443076364927
+      ],
+      "stakes": [
+        0.5570175710766341,
+        0.12684747589472206,
+        0.3161349530286439
+      ],
+      "temporalCharacter": [
+        0.037108694452399366,
+        0.8672832406804398,
+        0.09560806486716088
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The real reason people are leaving is the toxic dynamic in the leadership team.",
+    "signification": {
+      "energySlider": 0.7368679669363314,
+      "saidUnsaidSlider": 0.6593799462377712,
+      "affectTriad": [
+        0.30013412104220316,
+        0.29657929301876373,
+        0.4032865859390331
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Still Waiting",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "unacknowledged_desire",
+      "pattern": "recurring"
+    }
+  }
+}

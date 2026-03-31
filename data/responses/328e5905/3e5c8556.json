@@ -1,0 +1,46 @@
+{
+  "id": "3e5c8556",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-31T15:19:05.789Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "Someone leaked the restructuring plan and suddenly everyone was positioning instead of working.",
+    "signification": {
+      "experienceType": [
+        0.7239491775900503,
+        0.157561458469365,
+        0.11848936394058468
+      ],
+      "stakes": [
+        0.262966007034002,
+        0.49531125290277267,
+        0.24172274006322533
+      ],
+      "temporalCharacter": [
+        0.5769464843526073,
+        0.2554422067843798,
+        0.16761130886301276
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The 'open door policy' is a joke. The last person who used it was managed out.",
+    "signification": {
+      "energySlider": 0.43568003338300554,
+      "saidUnsaidSlider": 0.7441239621504625,
+      "affectTriad": [
+        0.48298992284193354,
+        0.2174911216485969,
+        0.2995189555094696
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Thing We Don't Discuss",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "fear",
+      "pattern": "recurring"
+    }
+  }
+}

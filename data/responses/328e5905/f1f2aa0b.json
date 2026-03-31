@@ -1,0 +1,46 @@
+{
+  "id": "f1f2aa0b",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-26T21:39:17.110Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The safety incident was handled well operationally but the emotional aftermath was never addressed.",
+    "signification": {
+      "experienceType": [
+        0.6607407418170971,
+        0.21006286723782816,
+        0.12919639094507457
+      ],
+      "stakes": [
+        0.16305744655882284,
+        0.5156156852768746,
+        0.32132686816430245
+      ],
+      "temporalCharacter": [
+        0.5311191181113553,
+        0.2122113998664952,
+        0.2566694820221496
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "I've been looking for other jobs for three months.",
+    "signification": {
+      "energySlider": 0.6537962424003017,
+      "saidUnsaidSlider": 0.7837727764631506,
+      "affectTriad": [
+        0.36012283799028816,
+        0.2934983726854791,
+        0.34637878932423266
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Emperor's New Strategy",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "fear",
+      "pattern": "recurring"
+    }
+  }
+}

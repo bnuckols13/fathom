@@ -1,0 +1,46 @@
+{
+  "id": "861e4b4d",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-30T16:20:54.352Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "Someone leaked the restructuring plan and suddenly everyone was positioning instead of working.",
+    "signification": {
+      "experienceType": [
+        0.2129650721293528,
+        0.6207964320716297,
+        0.16623849579901756
+      ],
+      "stakes": [
+        0.2849812309176605,
+        0.20428760508636387,
+        0.5107311639959757
+      ],
+      "temporalCharacter": [
+        0.15170556646508068,
+        0.6076079894168568,
+        0.24068644411806253
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The diversity initiatives are performative. Nothing has actually changed.",
+    "signification": {
+      "energySlider": 0.5866768214695357,
+      "saidUnsaidSlider": 0.5700712049764907,
+      "affectTriad": [
+        0.39787668929714526,
+        0.32698759011212725,
+        0.27513572059072744
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Smile and Comply",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "unacknowledged_desire",
+      "pattern": "nightmare"
+    }
+  }
+}

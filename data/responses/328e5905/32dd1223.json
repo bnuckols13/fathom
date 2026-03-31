@@ -1,0 +1,46 @@
+{
+  "id": "32dd1223",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-26T13:50:26.940Z",
+  "mode": "facilitated",
+  "capture1": {
+    "narrative": "A pilot project succeeded brilliantly but was quietly shelved because it made the wrong people look bad.",
+    "signification": {
+      "experienceType": [
+        0.7299214321459254,
+        0.22265333741222365,
+        0.04742523044185088
+      ],
+      "stakes": [
+        0.16796655023415524,
+        0.5100023496381271,
+        0.32203110012771763
+      ],
+      "temporalCharacter": [
+        0.6616289849255766,
+        0.16433029192775173,
+        0.17404072314667163
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "Everyone knows the strategy won't work but nobody will say it to the board.",
+    "signification": {
+      "energySlider": 0.8828835687029556,
+      "saidUnsaidSlider": 0.496254462450898,
+      "affectTriad": [
+        0.38950368444041084,
+        0.28966353862788913,
+        0.3208327769317001
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Innovation on Paper Only",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "knowledge",
+      "pattern": "recurring"
+    }
+  }
+}

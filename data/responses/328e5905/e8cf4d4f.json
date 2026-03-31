@@ -1,0 +1,46 @@
+{
+  "id": "e8cf4d4f",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-31T03:54:48.412Z",
+  "mode": "facilitated",
+  "capture1": {
+    "narrative": "The safety incident was handled well operationally but the emotional aftermath was never addressed.",
+    "signification": {
+      "experienceType": [
+        0.7811174246254743,
+        0.17225383942007566,
+        0.04662873595445004
+      ],
+      "stakes": [
+        0.2087586714961725,
+        0.5541508142148804,
+        0.23709051428894712
+      ],
+      "temporalCharacter": [
+        0.6431500184405956,
+        0.14843017835029929,
+        0.20841980320910514
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "I've stopped caring about the mission statement. It's just marketing.",
+    "signification": {
+      "energySlider": 0.5500659093674306,
+      "saidUnsaidSlider": 0.8713213973094347,
+      "affectTriad": [
+        0.39877638005259314,
+        0.24785706530283788,
+        0.353366554644569
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Emperor's New Strategy",
+    "signification": {
+      "speakability": "open",
+      "agency": "unacknowledged_desire",
+      "pattern": "recurring"
+    }
+  }
+}

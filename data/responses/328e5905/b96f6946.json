@@ -1,0 +1,46 @@
+{
+  "id": "b96f6946",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-24T21:37:14.475Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The new hire asked an obvious question that nobody else dared to ask. Nothing changed.",
+    "signification": {
+      "experienceType": [
+        0.25204010124702586,
+        0.6570697987669143,
+        0.09089009998605989
+      ],
+      "stakes": [
+        0.24852995564207675,
+        0.27641312119152744,
+        0.47505692316639575
+      ],
+      "temporalCharacter": [
+        0.18125371531108508,
+        0.571238753002089,
+        0.24750753168682593
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "I've been looking for other jobs for three months.",
+    "signification": {
+      "energySlider": 0.5517381059135368,
+      "saidUnsaidSlider": 0.3840529237991327,
+      "affectTriad": [
+        0.40667228011546896,
+        0.26663735871196853,
+        0.32669036117256245
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Smile and Comply",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "unacknowledged_desire",
+      "pattern": "fairy_tale"
+    }
+  }
+}

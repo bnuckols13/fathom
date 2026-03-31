@@ -1,0 +1,46 @@
+{
+  "id": "a64e5b55",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-29T07:39:56.705Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The safety incident was handled well operationally but the emotional aftermath was never addressed.",
+    "signification": {
+      "experienceType": [
+        0.17448565950350975,
+        0.13071245833607778,
+        0.6948018821604125
+      ],
+      "stakes": [
+        0.6372163445423682,
+        0.10027217384371033,
+        0.26251148161392157
+      ],
+      "temporalCharacter": [
+        0.08750534251551731,
+        0.8033935708138557,
+        0.10910108667062694
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "Everyone knows the strategy won't work but nobody will say it to the board.",
+    "signification": {
+      "energySlider": 0.578169787356472,
+      "saidUnsaidSlider": 0.37534185647899876,
+      "affectTriad": [
+        0.41788083721688923,
+        0.1908836763643545,
+        0.3912354864187562
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Trust Fall (Nobody Catching)",
+    "signification": {
+      "speakability": "open",
+      "agency": "unacknowledged_desire",
+      "pattern": "recurring"
+    }
+  }
+}

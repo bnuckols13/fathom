@@ -1,0 +1,46 @@
+{
+  "id": "135d3b2d",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-26T05:43:19.117Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "We had a team offsite where everyone talked about trust and collaboration, then went back to siloed work.",
+    "signification": {
+      "experienceType": [
+        0.6925423139549114,
+        0.24940892020922417,
+        0.05804876583586447
+      ],
+      "stakes": [
+        0.23719859909871696,
+        0.47318169890125045,
+        0.2896197020000326
+      ],
+      "temporalCharacter": [
+        0.573871890186957,
+        0.21805506152331983,
+        0.20807304828972328
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "I cry in my car before coming into the office some days.",
+    "signification": {
+      "energySlider": 0.6514649282184413,
+      "saidUnsaidSlider": 0.35224443016976115,
+      "affectTriad": [
+        0.4312635227036995,
+        0.26915234832339086,
+        0.2995841289729097
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Silence After",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "fear",
+      "pattern": "recurring"
+    }
+  }
+}

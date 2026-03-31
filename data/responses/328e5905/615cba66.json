@@ -1,0 +1,46 @@
+{
+  "id": "615cba66",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-27T15:47:59.849Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The CEO's town hall felt like a performance. The Q&A questions were pre-screened.",
+    "signification": {
+      "experienceType": [
+        0.12227505341486287,
+        0.167938822565639,
+        0.7097861240194983
+      ],
+      "stakes": [
+        0.5955564323555442,
+        0.10788583230930238,
+        0.29655773533515345
+      ],
+      "temporalCharacter": [
+        0.12264887303801125,
+        0.7430729382993012,
+        0.13427818866268756
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The real reason people are leaving is the toxic dynamic in the leadership team.",
+    "signification": {
+      "energySlider": 0.5684897006606896,
+      "saidUnsaidSlider": 0.6473131727053103,
+      "affectTriad": [
+        0.4507624307322658,
+        0.27986418761546805,
+        0.26937338165226615
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Emperor's New Strategy",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "fear",
+      "pattern": "fairy_tale"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "f0884c34",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-29T02:53:17.550Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The values on the wall say innovation but every new idea gets stuck in approval committees.",
+    "signification": {
+      "experienceType": [
+        0.17864666209541227,
+        0.1886740958454666,
+        0.6326792420591211
+      ],
+      "stakes": [
+        0.580709689395999,
+        0.14664564890300322,
+        0.2726446617009978
+      ],
+      "temporalCharacter": [
+        0.06328426766790622,
+        0.7544347727934313,
+        0.18228095953866258
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The diversity initiatives are performative. Nothing has actually changed.",
+    "signification": {
+      "energySlider": 0.543357874178717,
+      "saidUnsaidSlider": 0.5476380697704468,
+      "affectTriad": [
+        0.4036974978753662,
+        0.26056686663188544,
+        0.3357356354927483
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Silence After",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "knowledge",
+      "pattern": "recurring"
+    }
+  }
+}

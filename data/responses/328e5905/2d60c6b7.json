@@ -1,0 +1,46 @@
+{
+  "id": "2d60c6b7",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-31T07:02:54.581Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "The new hire asked an obvious question that nobody else dared to ask. Nothing changed.",
+    "signification": {
+      "experienceType": [
+        0.11891828655434965,
+        0.17911273563974142,
+        0.701968977805909
+      ],
+      "stakes": [
+        0.6312461890450995,
+        0.09655027507359172,
+        0.27220353588130863
+      ],
+      "temporalCharacter": [
+        0.04659793818310437,
+        0.8643386771458847,
+        0.08906338467101092
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "I've been looking for other jobs for three months.",
+    "signification": {
+      "energySlider": 0.5172350096742622,
+      "saidUnsaidSlider": 0.777741382000618,
+      "affectTriad": [
+        0.43999117335439275,
+        0.23523003781828408,
+        0.3247787888273232
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Silence After",
+    "signification": {
+      "speakability": "open",
+      "agency": "unacknowledged_desire",
+      "pattern": "recurring"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "8c832682",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-27T10:52:56.829Z",
+  "mode": "facilitated",
+  "capture1": {
+    "narrative": "My manager pulled me aside and said they didn't agree with the new policy but couldn't say that publicly.",
+    "signification": {
+      "experienceType": [
+        0.18439189039375004,
+        0.16594364269067483,
+        0.649664466915575
+      ],
+      "stakes": [
+        0.5982421239052891,
+        0.16093330902621097,
+        0.24082456706849997
+      ],
+      "temporalCharacter": [
+        0.09507024506817266,
+        0.7864587876903726,
+        0.11847096724145473
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The 'open door policy' is a joke. The last person who used it was managed out.",
+    "signification": {
+      "energySlider": 0.898283041715939,
+      "saidUnsaidSlider": 0.32739736194832914,
+      "affectTriad": [
+        0.3768319194797935,
+        0.27368621236416363,
+        0.3494818681560429
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Trust Fall (Nobody Catching)",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "fear",
+      "pattern": "recurring"
+    }
+  }
+}

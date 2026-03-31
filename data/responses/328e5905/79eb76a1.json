@@ -1,0 +1,46 @@
+{
+  "id": "79eb76a1",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-28T02:41:52.719Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "A pilot project succeeded brilliantly but was quietly shelved because it made the wrong people look bad.",
+    "signification": {
+      "experienceType": [
+        0.14261784068828043,
+        0.11076106723235857,
+        0.7466210920793611
+      ],
+      "stakes": [
+        0.6016091462441873,
+        0.08277867651262504,
+        0.31561217724318774
+      ],
+      "temporalCharacter": [
+        0.1146057782949031,
+        0.6807374062382779,
+        0.20465681546681888
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The real reason people are leaving is the toxic dynamic in the leadership team.",
+    "signification": {
+      "energySlider": 0.52991581594125,
+      "saidUnsaidSlider": 0.348077634388417,
+      "affectTriad": [
+        0.42662600234857073,
+        0.2451310436400056,
+        0.32824295401142367
+      ]
+    }
+  },
+  "capture3": {
+    "title": "The Adults Have Left",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "unacknowledged_desire",
+      "pattern": "recurring"
+    }
+  }
+}

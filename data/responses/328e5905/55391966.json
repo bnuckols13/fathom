@@ -1,0 +1,46 @@
+{
+  "id": "55391966",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-28T13:01:09.549Z",
+  "mode": "facilitated",
+  "capture1": {
+    "narrative": "The values on the wall say innovation but every new idea gets stuck in approval committees.",
+    "signification": {
+      "experienceType": [
+        0.6556980206754265,
+        0.1999779599784616,
+        0.14432401934611194
+      ],
+      "stakes": [
+        0.21650843954042534,
+        0.544124005925867,
+        0.23936755453370773
+      ],
+      "temporalCharacter": [
+        0.5710461605803498,
+        0.25311110411593984,
+        0.17584273530371045
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The person who got promoted is sleeping with the VP.",
+    "signification": {
+      "energySlider": 0.5974657907254278,
+      "saidUnsaidSlider": 0.6818496295588625,
+      "affectTriad": [
+        0.41381684457444967,
+        0.31522825280106964,
+        0.2709549026244808
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Another Reorganization",
+    "signification": {
+      "speakability": "corridor",
+      "agency": "knowledge",
+      "pattern": "recurring"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "74029f08",
+  "pulseId": "328e5905",
+  "submittedAt": "2026-03-28T13:18:46.303Z",
+  "mode": "distributed",
+  "capture1": {
+    "narrative": "Two departments have been in a cold war for years. Everyone knows but nobody names it.",
+    "signification": {
+      "experienceType": [
+        0.6978787140828421,
+        0.20327850042391948,
+        0.09884278549323855
+      ],
+      "stakes": [
+        0.22799753399211914,
+        0.4855067768878779,
+        0.286495689120003
+      ],
+      "temporalCharacter": [
+        0.6291608328783291,
+        0.13180009063356,
+        0.23903907648811093
+      ]
+    }
+  },
+  "capture2": {
+    "narrative": "The person who got promoted is sleeping with the VP.",
+    "signification": {
+      "energySlider": 0.42462213817858285,
+      "saidUnsaidSlider": 0.4831949322720812,
+      "affectTriad": [
+        0.5277997663711207,
+        0.16315485108575328,
+        0.309045382543126
+      ]
+    }
+  },
+  "capture3": {
+    "title": "Another Reorganization",
+    "signification": {
+      "speakability": "unspoken",
+      "agency": "unacknowledged_desire",
+      "pattern": "nightmare"
+    }
+  }
+}
